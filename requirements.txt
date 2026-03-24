@@ -1,0 +1,7 @@
+streamlit
+faiss-cpu
+transformers
+sentence-transformers
+pypdf
+python-docx
+torch
